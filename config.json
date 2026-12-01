@@ -72,6 +72,20 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "mini-search-engine",
+      "title": "Mini Search Engine",
+      "description": "Search a local collection of sample articles using Python string and list operations",
+      "path": "assignments/mini-search-engine",
+      "dueDate": "2026-12-08",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
