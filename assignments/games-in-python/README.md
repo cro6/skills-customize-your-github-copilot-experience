@@ -1,19 +1,50 @@
 
-# 🎮 Hangman Game Challenge
+# 📘 Assignment: Hangman Game
 
-Build the classic word-guessing game using Python strings, loops, and user input.
+## 🎯 Objective
 
-## � What You'll Build
+Build the classic word-guessing game Hangman using Python strings, loops, conditionals, random selection, and user input.
 
-Create a Hangman game where players guess letters to reveal a hidden word before running out of attempts.
+## 📝 Tasks
 
-**Skills practiced:** String manipulation, loops, conditionals, random selection
+### 🛠️ Set Up the Game
 
-## ✅ Must Have's
+#### Description
+Create a Python program that selects a hidden word and prepares the game state for the player.
 
-Your game must:
-- Randomly select words from a predefined list
-- Accept letter guesses and show current progress (_ _ _ format)
-- Track incorrect guesses remaining
-- End when word is guessed or attempts exhausted
-- Display win/lose messages
+#### Requirements
+Completed program should:
+
+- Include a predefined list of at least five words
+- Randomly select one word from the list
+- Track the number of incorrect guesses remaining
+- Display the word as underscores with one underscore for each letter
+- Convert all guesses to lowercase
+
+### 🛠️ Process Player Guesses
+
+#### Description
+Write a game loop that accepts letters from the player and updates the displayed word and remaining attempts.
+
+#### Requirements
+Completed program should:
+
+- Ask the player to guess one letter at a time
+- Reveal every matching letter in the hidden word
+- Display the player's progress in underscore format, such as `_ a _ g _ a _`
+- Decrease the remaining attempts when a letter is incorrect
+- Ignore or reject guesses that are not one alphabetic letter
+- Avoid counting repeated letters as a new incorrect guess
+
+### 🛠️ End the Game
+
+#### Description
+Finish the game by detecting wins and losses and displaying a clear result.
+
+#### Requirements
+Completed program should:
+
+- Continue until the entire word is guessed or no attempts remain
+- Display a win message and the hidden word when the player succeeds
+- Display a lose message and reveal the hidden word when the player loses
+- Show the player's remaining incorrect guesses when each guess is processed
